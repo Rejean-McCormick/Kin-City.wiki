@@ -23,3 +23,9 @@ B07 conserve la fermeture serveur de l'entrée musée; B08 emploie le module nat
 
 
 **Sources dans le dépôt :** [AGENTS.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/AGENTS.md) · [docs/10-ai-coordination/02_BRANCH_MATRIX.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/02_BRANCH_MATRIX.md) · [docs/B09/README_B09.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/B09/README_B09.md) · [src/server/BranchRuntime.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/BranchRuntime.luau).
+
+## Livrer une contribution vérifiable
+
+Une contribution doit identifier son périmètre, sa référence de départ, les fichiers modifiés et les contrats préservés. Les changements communs passent par B09; les effets sur la voirie et les façades sont revus avec B10. Les aperçus autonomes historiques ne doivent pas écraser le runtime intégré. Les sources déclaratives et leur projection générée doivent rester cohérentes. Le dossier de qualification doit décrire les tests effectués, leurs limites et les conditions de retour arrière.
+
+**Références techniques :** [docs/10-ai-coordination/09_INTEGRATION_PROTOCOL.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/09_INTEGRATION_PROTOCOL.md).

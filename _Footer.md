@@ -1,1 +1,1 @@
-Kin City / Koali · Référence documentaire KC36, 24 novembre 2026 · [Dépôt GitHub](https://github.com/Rejean-McCormick/Kin-City) · [Accueil](Home). Une capacité présente en source ne constitue pas une preuve de qualification en jeu.
+Kin City · Wiki KC36 enrichi — référence source du 24 novembre 2026 · [Code source](https://github.com/Rejean-McCormick/Kin-City) · [Accueil](Home). La présence de code ne constitue pas une qualification en jeu.

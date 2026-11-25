@@ -1,11 +1,15 @@
-## Kin City / Koali
+## Kin City
 
 **Découvrir**
 - [Accueil](Home)
 - [Vision et pédagogie](Vision-et-pedagogie)
+- [Univers et identité artistique](Univers-et-identite-artistique)
 - [Explorer Kin City](Explorer-Kin-City)
+- [Institutions et quartiers](Institutions-et-quartiers)
 - [Activités et création](Activites-et-creation)
+- [Parcours et mécaniques de jeu](Parcours-et-mecaniques-de-jeu)
 - [Missions éducatives](Missions-educatives)
+- [Conception ludopédagogique](Conception-ludopedagogique)
 - [Atelier du monde](Atelier-du-monde)
 - [Population et personnages](Population-et-personnages)
 

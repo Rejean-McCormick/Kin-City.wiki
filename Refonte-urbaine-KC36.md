@@ -24,3 +24,20 @@ Voir [Qualification](Qualification-et-depannage) pour les seuils de promotion et
 
 
 **Sources dans le dépôt :** [docs/09-refonte-urbaine/09_KC36_IMPLEMENTATION_ALIGNEMENT_1.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/09-refonte-urbaine/09_KC36_IMPLEMENTATION_ALIGNEMENT_1.md) · [docs/09-refonte-urbaine/01_VISION_ET_PLAN_DIRECTEUR.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/09-refonte-urbaine/01_VISION_ET_PLAN_DIRECTEUR.md) · [docs/10-ai-coordination/01_SOURCE_OF_TRUTH.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/01_SOURCE_OF_TRUTH.md) · [docs/10-ai-coordination/11_KNOWN_ISSUES.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/11_KNOWN_ISSUES.md).
+
+## Les six intersections à examiner
+
+L'audit statique KC35 calcule l'intersection entre une enveloppe de bâtiment orientée et une bande d'avenue. Il ne mesure pas une collision physique Roblox. Les chiffres historiques ci-dessous servent à prioriser une revue géométrique; ils ne sont pas un nouveau relevé de la Place actuelle.
+
+| Bâtiment | Avenue | Surface commune estimée (studs²) |
+|---|---|---:|
+| Bibliothèque | KonnectED | 1181,4 |
+| Hôtel de ville | Kreative | 1020,1 |
+| Musée | Kreative | 785,0 |
+| Campus | UCKK | 57,0 |
+| Maison Orgo | ethiKos | 41,7 |
+| Atelier Konstruct | keenKonnect | 3,5 |
+
+La cible proposée réserve les voies, les parvis, les dégagements et les parcelles avant de placer les bâtiments. Une exception de superposition en projection doit correspondre à une infrastructure 3D documentée (pont, tunnel ou autre niveau) avec dégagement validé. Les nouvelles positions ne sont pas approuvées par cette page.
+
+**Références techniques :** [docs/09-refonte-urbaine/02_CONTRAT_PARCELLAIRE_ET_VOIRIE.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/09-refonte-urbaine/02_CONTRAT_PARCELLAIRE_ET_VOIRIE.md).

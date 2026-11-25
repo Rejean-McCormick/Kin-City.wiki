@@ -18,7 +18,7 @@ Le wiki est un point d'entrée; les contrats et ADR du dépôt restent la réfé
 - Documenter versions, droits et provenance des ressources.
 - Actualiser le wiki lors d'une modification de la livraison; ne pas remplacer la documentation normative par un résumé.
 
-Références : [CONTRIBUTING.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/CONTRIBUTING.md) · [Registre ADR](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/06-gouvernance/adr/README.md) · [Traçabilité](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/05-qualification/traçabilite.md) · [LICENSE-DECISION.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/LICENSE-DECISION.md).
+Références : [CONTRIBUTING.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/CONTRIBUTING.md) · [Registre ADR](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/06-gouvernance/adr/README.md) · [Acceptation](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/05-qualification/acceptation.md) · [LICENSE-DECISION.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/LICENSE-DECISION.md).
 
 ## Coordination KC36
 
@@ -26,3 +26,7 @@ Les travaux passent par B01–B10, avec B09 responsable des contrats partagés. 
 
 
 **Sources dans le dépôt :** [AGENTS.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/AGENTS.md) · [docs/10-ai-coordination/01_SOURCE_OF_TRUTH.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/01_SOURCE_OF_TRUTH.md) · [docs/10-ai-coordination/02_BRANCH_MATRIX.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/02_BRANCH_MATRIX.md).
+
+## Règle éditoriale du wiki
+
+Employer **Kin City** comme nom du produit, de la ville et de l'expérience. Les noms propres des institutions et des applications propriétaires conservent leur signification. Les pages publiques ne doivent pas recopier les travaux universitaires, des secrets locaux ou des traces privées. Chaque affirmation de disponibilité doit indiquer son niveau de preuve. Le dépôt source et le wiki sont synchronisés séparément par le mainteneur.

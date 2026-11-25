@@ -16,3 +16,9 @@ Après installation ciblée de la population, vérifier le nombre effectivement 
 
 
 **Sources dans le dépôt :** [docs/10-ai-coordination/15_NPC_POPULATION_V36.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/15_NPC_POPULATION_V36.md) · [src/server/CityPopulationV36.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/CityPopulationV36.luau) · [src/server/Citizens.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/Citizens.luau) · [src/server/NativeR15Citizens.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/NativeR15Citizens.luau) · [src/server/PromptRouter.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/PromptRouter.luau).
+
+## Présence et comportements
+
+Le document de conception distingue les avatars de joueurs des personnages de décor, et prévoit des archétypes de guides, bibliothécaires, passants et agents d'accueil. Les états comportementaux envisagés incluent repos, déplacement, salutation et retour. Les personnages enrichissent l'espace sans se faire passer pour des utilisateurs réels. Un PNJ ne compte jamais comme participant humain à une décision ou preuve d'apprentissage. Les comportements narratifs avancés et la variation selon un scénario restent des pistes de développement.
+
+**Références techniques :** [docs/01-produit/personnages.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/01-produit/personnages.md).

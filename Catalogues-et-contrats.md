@@ -34,3 +34,7 @@ La référence KC33 verrouille 23 fichiers de contrat. Les neuf clés de Place, 
 
 
 **Sources dans le dépôt :** [docs/10-ai-coordination/01_SOURCE_OF_TRUTH.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/01_SOURCE_OF_TRUTH.md) · [docs/10-ai-coordination/10_QUALITY_GATES.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/10_QUALITY_GATES.md) · [docs/09-refonte-urbaine/contrats/site_manifest.schema.json](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/09-refonte-urbaine/contrats/site_manifest.schema.json).
+
+## Exemple de lecture des identifiants
+
+`konnected.library` désigne un bâtiment, `library` une destination logique et `city.konnected.library.entry` sa porte depuis la ville. Le libellé public peut évoluer sans changer ces identifiants. Une modification de géométrie doit conserver les relations de navigation ou faire l'objet d'une migration documentée. Un registre d'assets associe les ressources à leur usage et leur provenance; son existence ne prouve pas que le moteur a chargé les ressources.

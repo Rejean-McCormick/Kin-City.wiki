@@ -45,3 +45,7 @@ Comparer les captures avant/après dans des conditions reproductibles; mesurer c
 
 
 **Sources dans le dépôt :** [VALIDATION_KC36_REPO.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/VALIDATION_KC36_REPO.md) · [docs/09-refonte-urbaine/09_KC36_IMPLEMENTATION_ALIGNEMENT_1.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/09-refonte-urbaine/09_KC36_IMPLEMENTATION_ALIGNEMENT_1.md) · [docs/10-ai-coordination/10_QUALITY_GATES.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/10_QUALITY_GATES.md) · [docs/10-ai-coordination/KC36_PRODUCTION_GATE_PORTES.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/KC36_PRODUCTION_GATE_PORTES.md).
+
+## Fiche de preuve recommandée
+
+Pour chaque test, noter la révision, l'environnement (hors moteur, Studio ou client publié), l'appareil, le scénario, le résultat attendu, le résultat observé et la pièce justificative. Un échec ou un test non exécuté doit rester visible. Les parcours éducatifs nécessiteront également une évaluation pédagogique distincte des mesures techniques. Voir [Conception ludopédagogique](Conception-ludopedagogique).

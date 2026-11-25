@@ -24,3 +24,7 @@ Voir également [Missions éducatives](Missions-educatives) pour le chantier de 
 
 
 **Sources dans le dépôt :** [config/library_journey.json](https://github.com/Rejean-McCormick/Kin-City/blob/main/config/library_journey.json) · [src/server/LibraryJourneyRuntime.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/LibraryJourneyRuntime.luau) · [src/server/init.server.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/init.server.luau) · [src/server/InteriorEditorV36.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/InteriorEditorV36.luau).
+
+## Découvrir, jouer ou contribuer
+
+Les activités locales, les futures missions scolaires et les outils d'édition n'ont pas le même public ni les mêmes droits. Une promenade n'exige pas d'identité externe. Une activité locale doit pouvoir être comprise et quittée sans pénalité artificielle. Une modification de décor est une opération réservée aux personnes autorisées, et une preuve d'apprentissage appartient à un processus pédagogique distinct. Voir [Parcours et mécaniques de jeu](Parcours-et-mecaniques-de-jeu) et [Atelier du monde](Atelier-du-monde).

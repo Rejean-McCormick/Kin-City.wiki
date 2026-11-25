@@ -24,3 +24,9 @@ Sources : [docs/00-fondations/vision.md](https://github.com/Rejean-McCormick/Kin
 ## Apprendre en jouant, sans imposer l'école à toute la ville
 
 La vision de Kin City articule exploration libre, résolution de problèmes et coopération. La future coquille de missions doit pouvoir différencier rôle, récit, objectif et rétroaction sans transformer chaque activité en exercice scolaire. Les apprentissages coopératifs et les situations d'accès à distance constituent des pistes de conception, non des bénéfices démontrés. Voir [Missions éducatives](Missions-educatives).
+
+## De la découverte à l'action
+
+Une visite peut commencer par la curiosité et se poursuivre par l'observation d'un phénomène, la lecture d'un récit ou l'expérimentation d'un objet. Le passage à une mission structurée doit rester un choix explicite. La ville peut alors devenir un contexte de résolution de problèmes, de dialogue et de création. Le potentiel de la mémoire spatiale, de la motivation et de l'apprentissage collectif constitue une hypothèse de conception à étudier, non une efficacité déjà mesurée.
+
+Voir [Univers et identité artistique](Univers-et-identite-artistique) et [Conception ludopédagogique](Conception-ludopedagogique).

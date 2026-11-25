@@ -42,3 +42,18 @@ Après `WorldBuilder.build(true)`, `BranchRuntime.apply` raccorde les contributi
 
 
 **Sources dans le dépôt :** [src/server/BranchRuntime.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/BranchRuntime.luau) · [docs/10-ai-coordination/02_BRANCH_MATRIX.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/02_BRANCH_MATRIX.md) · [docs/09-refonte-urbaine/09_KC36_IMPLEMENTATION_ALIGNEMENT_1.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/09-refonte-urbaine/09_KC36_IMPLEMENTATION_ALIGNEMENT_1.md).
+
+## Délimiter les quatre niveaux d'état
+
+Les données de conception dans les catalogues décrivent le monde reproductible. Les modules générés en sont une projection. Les instances Roblox et les journaux d'édition sont des états d'exécution ou de travail distincts. Enfin, les données métier kOA demeurent sous contrôle des applications propriétaires. Une retouche locale ne modifie pas automatiquement le catalogue; une réponse de jeu ne devient pas une écriture métier.
+
+```mermaid
+flowchart LR
+ A[Manifestes versionnes] --> B[Generation]
+ B --> C[Instances Roblox]
+ D[Retouches autorisees] --> C
+ D -. revue et promotion .-> A
+ C -. futur contrat autorise .-> E[Services proprietaires]
+```
+
+Voir [Catalogues et contrats](Catalogues-et-contrats), [Atelier du monde](Atelier-du-monde) et [Intégration kOA](Integration-kOA).

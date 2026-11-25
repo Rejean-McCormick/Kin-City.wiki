@@ -27,3 +27,7 @@ La politique `ArtDecoPolicy.isTestTarget` interdit la Place de production aux in
 
 
 **Sources dans le dépôt :** [src/server/ArtDecoPolicy.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/ArtDecoPolicy.luau) · [src/server/InteriorEditorV36.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/InteriorEditorV36.luau) · [docs/10-ai-coordination/KC36_PRODUCTION_GATE_PORTES.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/KC36_PRODUCTION_GATE_PORTES.md).
+
+## Participation et inclusion
+
+Prévoir des actions accessibles au clavier, à la manette et au tactile, des indications compréhensibles indépendamment de la couleur, une possibilité de retour et des alternatives lorsque l'activité collective est interrompue. Pour des activités encadrées, limiter la collecte au strict nécessaire et ne pas exposer les profils ou traces pédagogiques d'autres participants. Les besoins d'un public distant ou en situation de handicap doivent faire l'objet de tests réels; la seule possibilité de rejoindre un monde virtuel ne démontre pas son accessibilité.

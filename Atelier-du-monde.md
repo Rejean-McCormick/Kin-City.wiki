@@ -12,7 +12,7 @@ L'atelier est réservé au propriétaire désigné (ou créateur individuel de l
 
 ## Persistance et compatibilité
 
-Le journal courant utilise `KinCity_WorldEditorV36_v1`, clé `place_<PlaceId>`. L'ancien journal de l'atelier intérieur (`KinCity_InteriorEditorV36_v1`) et le Mode Création historique (`KinCity_Koali_PlayerBuild_v1`) sont distincts. Aucune migration de données entre eux n'est démontrée ici. Le Mode Création ancien reste chargé; vérifier les interactions entre outils et la cohérence après reconstruction. Un DataStore inaccessible doit être signalé, et ne doit jamais être interprété comme une sauvegarde réussie.
+Le journal courant utilise `KinCity_WorldEditorV36_v1`, clé `place_<PlaceId>`. L'ancien journal de l'atelier intérieur (`KinCity_InteriorEditorV36_v1`) et le Mode Création historique sont distincts. Aucune migration de données entre eux n'est démontrée ici. Le Mode Création ancien reste chargé; vérifier les interactions entre outils et la cohérence après reconstruction. Un DataStore inaccessible doit être signalé, et ne doit jamais être interprété comme une sauvegarde réussie.
 
 L'installateur monde entier exige la Place principale et les modules précédents; il conserve leurs sources dans `ServerStorage.KC36WorldEditorBackupV1`. Voir [Installation](Installation-Roblox-Studio). Ne pas confondre restauration de scripts et restauration de données ou de décor.
 
@@ -22,3 +22,7 @@ Tester propriétaire/non-propriétaire, objet entier/pièce, copie, déplacement
 
 
 **Sources dans le dépôt :** [src/server/InteriorEditorV36.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/InteriorEditorV36.luau) · [src/client/InteriorEditorClientV36.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/client/InteriorEditorClientV36.luau) · [src/server/PlayerBuildServer.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/PlayerBuildServer.luau) · [tools/studio/KC36_INSTALL_EDITEUR_MONDE_COMPLET_RS.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/tools/studio/KC36_INSTALL_EDITEUR_MONDE_COMPLET_RS.luau) · [docs/10-ai-coordination/16_ATELIER_INTERIEUR_KC36.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/16_ATELIER_INTERIEUR_KC36.md).
+
+## Séquence de travail recommandée
+
+Choisir une copie de travail, noter l'identité du lieu et la version installée, sélectionner un objet non protégé, réaliser une transformation minimale et vérifier le retour visuel. Tester ensuite annulation/rétablissement, puis vérifier une reconnexion. Documenter les modifications à promouvoir dans les catalogues. Une sauvegarde de scripts ne suffit pas à protéger un décor ni le contenu d'un DataStore; conserver une sauvegarde indépendante et prévoir une restauration. Une modification esthétique ne doit pas masquer une porte ou réduire son dégagement. Voir [Refonte urbaine](Refonte-urbaine-KC36).

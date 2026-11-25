@@ -22,3 +22,7 @@ Le travail universitaire de conception reste distinct du dépôt produit et du w
 
 
 **Sources dans le dépôt :** [config/library_journey.json](https://github.com/Rejean-McCormick/Kin-City/blob/main/config/library_journey.json) · [src/server/LibraryJourneyRuntime.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/LibraryJourneyRuntime.luau) · [src/server/CooperativeRuntime.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/CooperativeRuntime.luau) · [src/server/init.server.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/init.server.luau) · [catalog/capabilities.json](https://github.com/Rejean-McCormick/Kin-City/blob/main/catalog/capabilities.json).
+
+## Un format réutilisable plutôt qu'un jeu par notion
+
+Le devis cible pourrait associer un identifiant de mission, une révision, des rôles, des stations, des informations distribuées, des règles de transition, des retours et des références d'objectifs pédagogiques. Ces champs constituent une proposition de conception, pas un nouveau schéma canonique. La fête de la sorcière est un bon scénario candidat pour les mathématiques et la coordination; le mystère de la bibliothèque pour la compréhension et la recherche d'indices. Leur généralisation devra être éprouvée sans modifier les règles du monde à chaque scénario. Voir [Conception ludopédagogique](Conception-ludopedagogique).

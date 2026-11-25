@@ -33,3 +33,7 @@ Les neuf PlaceIds du catalogue restent `null`; aucune publication multi-Place n'
 
 
 **Sources dans le dépôt :** [MISE_A_JOUR_KC36_LIRE_EN_PREMIER.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/MISE_A_JOUR_KC36_LIRE_EN_PREMIER.md) · [docs/10-ai-coordination/KC36_PRODUCTION_GATE_PORTES.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/KC36_PRODUCTION_GATE_PORTES.md) · [docs/10-ai-coordination/15_NPC_POPULATION_V36.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/15_NPC_POPULATION_V36.md) · [tools/studio/KC36_INSTALL_EDITEUR_MONDE_COMPLET_RS.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/tools/studio/KC36_INSTALL_EDITEUR_MONDE_COMPLET_RS.luau) · [config/place_ids.json](https://github.com/Rejean-McCormick/Kin-City/blob/main/config/place_ids.json).
+
+## Journal minimal d'intervention
+
+Noter le fichier Place de départ, la révision source, le script choisi, ses préconditions, les messages Output, les contrôles effectués en Play et le chemin de la sauvegarde. Ne pas publier à partir d'une copie de test non identifiée. Si les versions du module et de l'installateur divergent, arrêter et vérifier les sources plutôt que d'essayer plusieurs scripts successivement.

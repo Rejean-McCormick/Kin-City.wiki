@@ -28,3 +28,7 @@ Ce sont des priorités proposées, non un calendrier de livraison. Voir [Refonte
 
 
 **Sources dans le dépôt :** [AGENTS.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/AGENTS.md) · [docs/10-ai-coordination/11_KNOWN_ISSUES.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/10-ai-coordination/11_KNOWN_ISSUES.md) · [docs/09-refonte-urbaine/09_KC36_IMPLEMENTATION_ALIGNEMENT_1.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/09-refonte-urbaine/09_KC36_IMPLEMENTATION_ALIGNEMENT_1.md) · [src/server/InteriorEditorV36.luau](https://github.com/Rejean-McCormick/Kin-City/blob/main/src/server/InteriorEditorV36.luau).
+
+## Préserver la continuité de Kin City
+
+Une première étape consolide la ville, les lieux et les mécaniques existantes. Une seconde vise la généralisation des missions, avec un prototype et un scénario alternatif. Une troisième pourra raccorder des services autorisés et qualifier les parcours distribués. Ces étapes sont des propositions de priorisation, non des promesses calendaires. La cohérence du nom public Kin City est une décision éditoriale de ce wiki; les anciens libellés inscrits dans le code ou dans une Place doivent être migrés séparément et sans modifier les identifiants permanents.
