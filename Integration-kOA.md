@@ -39,3 +39,17 @@ Kontexte décrit les scénarios, Kompose prépare les missions et rôles, Akor p
 ## Règle d'intégration : ne pas déplacer l'autorité
 
 Une interaction Roblox peut présenter une information ou demander une action; l'application propriétaire décide si cette action est autorisée et en confirme le résultat. Pour une future intégration, le contrat doit préciser l'identité, le contexte, le type d'opération, les données minimales, les erreurs, la confirmation et la traçabilité. Une indisponibilité externe doit préserver autant que possible l'exploration locale. Aucun identifiant de joueur ne doit être traité automatiquement comme un compte métier ou comme une autorisation scolaire.
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Décision d'architecture, pas de connexion effective.
+
+### Décision
+
+Konnaxion possède ses consultations/DecisionRecords, Orgo son opérationnel, UCKK le pédagogique, Koali la présentation.
+
+### Vérification
+
+Vérifier les manifestes touchés, l'absence de contournement de l'autorité et les tests indiqués dans `docs/05-qualification/acceptation.md`. Aucun statut « implémenté » n'est induit par ce document.
+
+Source du dépôt : `docs/06-gouvernance/adr/008-autorites-koa.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

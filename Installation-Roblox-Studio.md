@@ -37,3 +37,16 @@ Les neuf PlaceIds du catalogue restent `null`; aucune publication multi-Place n'
 ## Journal minimal d'intervention
 
 Noter le fichier Place de départ, la révision source, le script choisi, ses préconditions, les messages Output, les contrôles effectués en Play et le chemin de la sauvegarde. Ne pas publier à partir d'une copie de test non identifiée. Si les versions du module et de l'installateur divergent, arrêter et vérifier les sources plutôt que d'essayer plusieurs scripts successivement.
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Barrière de production : vérifier dans Studio avant publication.
+
+### Correction durable
+
+- `ArtDecoPolicy.isTestTarget` reste **strictement inchangé** et interdit toujours le PlaceId de production aux installateurs de test.
+- `ArtDecoPolicy.isRuntimeTarget` autorise le seul `config.production_place_id`, sans dépendre du marqueur `KinArtDecoTestPlace`, ou bien une Place de test déjà autorisée et explicitement marquée.
+- `ArtDecoAssets.allowed` et `checkTarget` s'appuient sur cette autorisation de runtime. En production, `checkTarget` vérifie le Package central et l'attribut 121/121.
+- Aucun changement aux entrées, ancrages, bâtiments, structures, 121 GLB, lecteurs musique, PNJ ou contrats B01–B10.
+
+Source du dépôt : `docs/10-ai-coordination/KC36_PRODUCTION_GATE_PORTES.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

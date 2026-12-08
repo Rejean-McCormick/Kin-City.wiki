@@ -1,5 +1,7 @@
 # État et feuille de route — KC36
 
+> **Actualisation — 7 décembre 2026:** KC36 ALIGNEMENT-1 est la référence de migration du 27 octobre ; le dépôt source ne contient pas la Place Roblox active ni une preuve de publication. Voir [KC36 Alignement et qualification](KC36-Alignement-et-qualification). Les éléments datés ci-dessous restent des références historiques dans leur périmètre.
+
 Référence : snapshot source du 24 novembre 2026. Les documents historiques ne décrivent pas tous le dernier état. Le code courant prime pour ce qui est inspectable; les décisions produit et contrats restent normatifs. Ni HEAD GitHub ni la Place réelle n'ont été vérifiés pour cette révision du wiki.
 
 | Domaine | État |

@@ -1,5 +1,27 @@
 # Qualification et dépannage
 
+## Deux barrières de preuve : KC36
+
+L'ADR 016 distingue explicitement A (schémas et plans hors moteur) de B (qualification Roblox en conditions réelles). KC36 consolide des sources et la coordination des dix branches ; ce n'est ni un nouveau build Roblox certifié ni une publication des neuf Places. Le code de scène, les HUD client et les catalogues ne remplacent pas l'inspection de la Place réellement installée.
+
+| Barrière | Preuve attendue | Conclusion permise |
+|---|---|---|
+| A | Contrats, validations spatiales, tests hors moteur, provenance | Cohérence du paquet source |
+| B | Inspection et essais sur la configuration Roblox concernée | Résultat limité au build, environnement et parcours réellement testés |
+| Promotion | Revue explicite des preuves et blocages | Décision de publication distincte |
+
+Les téléportations nécessitent une qualification dans leur environnement Roblox. Conserver les références KC34/KC35, les résultats datés et les preuves de migration KC36 sans les requalifier par simple changement de version. Voir [KC36 Alignement et qualification](KC36-Alignement-et-qualification).
+
+### Repères dans le snapshot (lecture statique)
+
+- `src/server/CityPopulationV36.luau`
+- `src/server/B10WayfindingKC36.luau`
+- `src/client/InteriorEditorClientV36.luau`
+- `tests/test_kc36_alignment.py` — `read`, `KC36Alignment`
+- `tests/test_kc36_production_gate.py` — `ProductionPolicySourceTests`
+
+Documentation propriétaire: `README_KC36_AI_DOCS.md`, `docs/06-gouvernance/adr/016-qualification-deux-barrieres.md`. Les fichiers de test sont des références présentes, non des tests réexécutés.
+
 Ne pas confondre tests hors moteur, inspection en Studio, qualification client publié et décision de promotion. Aucun test Roblox ni nouveau test de code n'a été exécuté pour la rédaction de ce wiki.
 
 ## Vérification hors Studio

@@ -26,3 +26,19 @@ Tester propriétaire/non-propriétaire, objet entier/pièce, copie, déplacement
 ## Séquence de travail recommandée
 
 Choisir une copie de travail, noter l'identité du lieu et la version installée, sélectionner un objet non protégé, réaliser une transformation minimale et vérifier le retour visuel. Tester ensuite annulation/rétablissement, puis vérifier une reconnexion. Documenter les modifications à promouvoir dans les catalogues. Une sauvegarde de scripts ne suffit pas à protéger un décor ni le contenu d'un DataStore; conserver une sauvegarde indépendante et prévoir une restauration. Une modification esthétique ne doit pas masquer une porte ou réduire son dégagement. Voir [Refonte urbaine](Refonte-urbaine-KC36).
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+KC36 : distinction entre Studio, sources et validation effective.
+
+### État livré : code et installateur ; non encore validé en Play chez le propriétaire
+
+Responsabilité : B09 (API/persistance/sécurité), B01–B08 (mobilier non interactif des institutions). B10 ne possède pas les intérieurs. Aucun changement à la bibliothèque Art déco centrale (121 sources).
+
+### Expérience
+
+Depuis un intérieur de Kin City, le propriétaire ouvre **ATELIER • Modifier l'intérieur** dans le menu. Activer **SÉLECTION**, cliquer/toucher un meuble, puis **DÉPLACER**, **ROTATION**, **DUPLIQUER** ou **EFFACER**. La suppression nécessite deux clics. **ANNULER** et **RÉTABLIR** portent sur l'historique de la Place. Téléphone et manette : sélection tactile ou R2 ; les commandes disposent de boutons.
+
+Cette première passe adopte le principe d'un éditeur de construction LEGO Worlds, sans prétendre reproduire toutes ses fonctions : manipulation par grille **0,5 stud**, duplication et effacement d'objets entiers. La gomme de terrain, le pinceau libre, le redimensionnement des modèles et le placement à la souris avec silhouette fantôme ne sont pas implémentés.
+
+Source du dépôt : `docs/10-ai-coordination/16_ATELIER_INTERIEUR_KC36.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

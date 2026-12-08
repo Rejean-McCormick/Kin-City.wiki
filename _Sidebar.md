@@ -29,3 +29,9 @@
 
 ---
 [Code source](https://github.com/Rejean-McCormick/Kin-City) · [Documentation technique](https://github.com/Rejean-McCormick/Kin-City/tree/main/docs)
+
+**Actualisation — décembre 2026**
+
+- [KC36 Alignement et qualification](KC36-Alignement-et-qualification)
+
+- [Contrats présents dans le snapshot](Snapshot-Contract-Reference)

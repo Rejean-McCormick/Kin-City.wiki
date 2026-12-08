@@ -1,5 +1,12 @@
 # Catalogues et contrats
 
+## Référence des contrats
+
+[Contrats présents dans le snapshot](Snapshot-Contract-Reference). Contrats du dépôt ; aucune preuve de publication Roblox.
+
+**Sources du snapshot :** `schemas/city.schema.json`, `schemas/place_recipe.schema.json`, `schemas/spatial.schema.json`, `schemas/doors.schema.json`.
+
+
 ## Registres principaux
 
 | Fichier | Objet |

@@ -1,5 +1,9 @@
 # Kin City
 
+> **Actualisation — 7 décembre 2026.** KC36 ALIGNEMENT-1 est la référence de migration du 27 octobre ; le dépôt source ne contient pas la Place Roblox active ni une preuve de publication.
+
+- [KC36 Alignement et qualification](KC36-Alignement-et-qualification)
+
 **Explorer un monde. Comprendre ses liens. Créer et agir ensemble.**
 
 Kin City est une ville virtuelle développée dans Roblox, conçue comme une expérience de jeu à part entière et comme une interface immersive de l'écosystème kOA. Ses institutions, ses rues et ses espaces culturels donnent une forme concrète à des activités humaines : apprendre, rechercher, imaginer, débattre, coopérer, organiser et transmettre.

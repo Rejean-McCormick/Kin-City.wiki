@@ -40,3 +40,25 @@ L'intégration de modèles narratifs plus riches demeure prospective. Voir [Popu
 
 
 **Références techniques :** [docs/00-fondations/vision.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/00-fondations/vision.md) · [docs/07-construction/bible-artistique.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/07-construction/bible-artistique.md) · [catalog/art_deco_assets.json](https://github.com/Rejean-McCormick/Kin-City/blob/main/catalog/art_deco_assets.json) · [catalog/art_deco_contexts.json](https://github.com/Rejean-McCormick/Kin-City/blob/main/catalog/art_deco_contexts.json) · [docs/09-refonte-urbaine/05_LANGAGE_VISUEL_V30_ET_SIGNALETIQUE.md](https://github.com/Rejean-McCormick/Kin-City/blob/main/docs/09-refonte-urbaine/05_LANGAGE_VISUEL_V30_ET_SIGNALETIQUE.md).
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Contrat visuel KC36, à vérifier dans Studio.
+
+### Explicit owner rules (DECIDED)
+
+- **No camera-facing, floating, dynamically sized or giant billboard waypoint panels**; remove the B10 `BillboardGui` overlays rather than replacing them with smaller floating UI.
+- **Do not label districts by clock times** (e.g. `SECTEUR 10 H`). Historical hour/cadran metadata may remain internal to the plan math only.
+- Prefer **physical signage integrated into façade/parvis/ground architecture**, sized and placed at real-world coordinates, with readable foreground/background contrast.
+- Landscape, coherent Art Deco rhythm, building massing, sidewalk and pedestrian access should be **visually superior or at least equal to V30** from matched camera viewpoints.
+- Avoid random skyline clutter, buildings that appear suspended over roads or spawn, and too many accent materials/glass layers on mobile.
+
+### Provenance and implementation caveat
+
+`contrib/places/city/Wayfinding.luau` and its `src/server/B10Wayfinding.luau` packaged copy in original KC35 contain dynamic B10 markers. A separate KC35 visual hotfix/proposed corrected source was prepared; do **not** assume it was merged into the source archive used by an agent. Before coding, inspect the actual branch overlay and test for `BillboardGui` and hour labels.
+
+Signage integration is owned by B10; B09 checks runtime/API and user-facing constraints. Institution branches provide destination title and threshold requirements, not city-wide sign-placement functions.
+
+See `09-refonte-urbaine/05_LANGAGE_VISUEL_V30_ET_SIGNALETIQUE.md` (`../09-refonte-urbaine/05_LANGAGE_VISUEL_V30_ET_SIGNALETIQUE.md`) and `09-refonte-urbaine/decisions/ADR-019-SIGNALETIQUE_PHYSIQUE.md` (`../09-refonte-urbaine/decisions/ADR-019-SIGNALETIQUE_PHYSIQUE.md`).
+
+Source du dépôt : `docs/10-ai-coordination/07_SIGNAGE_AND_VISUAL_STYLE.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

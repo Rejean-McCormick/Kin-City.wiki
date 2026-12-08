@@ -31,3 +31,17 @@ La politique `ArtDecoPolicy.isTestTarget` interdit la Place de production aux in
 ## Participation et inclusion
 
 Prévoir des actions accessibles au clavier, à la manette et au tactile, des indications compréhensibles indépendamment de la couleur, une possibilité de retour et des alternatives lorsque l'activité collective est interrompue. Pour des activités encadrées, limiter la collecte au strict nécessaire et ne pas exposer les profils ou traces pédagogiques d'autres participants. Les besoins d'un public distant ou en situation de handicap doivent faire l'objet de tests réels; la seule possibilité de rejoindre un monde virtuel ne démontre pas son accessibilité.
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Exigences produit, non certification.
+
+### Public
+
+L'expérience se veut largement accessible à différents âges et capacités, sur PC, tablette, téléphone et éventuellement manette. L'accessibilité ne doit pas être confinée à la version Web future.
+
+### Qualification
+
+Tester au minimum sur écran large, téléphone/tactile et manette, avec polices agrandies dans l'environnement si disponibles. Consigner capture, appareil, résolution, interaction testée, résultat, problème connu. Les critères chiffrés d'ergonomie devront être établis et mesurés dans la campagne de qualification.
+
+Source du dépôt : `docs/01-produit/accessibilite.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

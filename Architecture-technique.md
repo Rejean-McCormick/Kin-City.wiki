@@ -1,5 +1,7 @@
 # Architecture technique
 
+> **Actualisation — 7 décembre 2026:** KC36 ALIGNEMENT-1 est la référence de migration du 27 octobre ; le dépôt source ne contient pas la Place Roblox active ni une preuve de publication. Voir [KC36 Alignement et qualification](KC36-Alignement-et-qualification). Les éléments datés ci-dessous restent des références historiques dans leur périmètre.
+
 La génération de la ville et le runtime sont séparés des applications métier kOA. Les sources Luau sont organisées en modules partagés, serveur et client; les manifestes déterminent la géométrie, les lieux, les portes, les interactions et les ressources.
 
 ```mermaid
