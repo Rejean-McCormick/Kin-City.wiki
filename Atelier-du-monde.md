@@ -1,5 +1,9 @@
 # Atelier du monde — KC36
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **Complément du 23 décembre 2026.** Le propriétaire seul édite les cibles visuelles : translation, rotation, duplication, effacement réversible, annulation/rétablissement; distance et cible sont vérifiées côté serveur. [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23).
+
+
 **État : code présent, qualification Play et persistance en ligne à vérifier.** La documentation initiale de l'atelier intérieur est historique : les modules courants `InteriorEditorV36` et `InteriorEditorClientV36` portent désormais la révision WORLD EDIT V1, qui vise les décors de la ville et des huit intérieurs.
 
 ## Utilisation prévue

@@ -1,5 +1,11 @@
 # Kin City
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **État vérifié du snapshot — 23 décembre 2026.** Le guide d’édition du monde du 23 décembre confirme la fonction existante et précise la relecture du journal protégé.
+>
+> **Version/périmètre : ** KC36 WORLD EDIT V1 ; candidat B09 R3. Lire [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23) pour les sources, les limites et les preuves datées.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **Actualisation — 7 décembre 2026.** KC36 ALIGNEMENT-1 est la référence de migration du 27 octobre ; le dépôt source ne contient pas la Place Roblox active ni une preuve de publication.
 
 - [KC36 Alignement et qualification](KC36-Alignement-et-qualification)

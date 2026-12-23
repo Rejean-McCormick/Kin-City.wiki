@@ -1,5 +1,9 @@
 # Qualification et dépannage
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **Complément du 23 décembre 2026.** Le journal KinCity_WorldEditorV36_v1 demeure distinct de l’ancien atelier intérieur, non migré. Les composants techniques marqués restent protégés, et le terrain n’est pas éditable par cet outil. [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Deux barrières de preuve : KC36
 
 L'ADR 016 distingue explicitement A (schémas et plans hors moteur) de B (qualification Roblox en conditions réelles). KC36 consolide des sources et la coordination des dix branches ; ce n'est ni un nouveau build Roblox certifié ni une publication des neuf Places. Le code de scène, les HUD client et les catalogues ne remplacent pas l'inspection de la Place réellement installée.
